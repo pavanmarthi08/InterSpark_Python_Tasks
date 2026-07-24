@@ -1,0 +1,25 @@
+==========================================
+      PYTHON FILE ORGANIZER
+==========================================
+
+Enter folder path:
+C:\Users\Manikanta\Desktop\TestFolder
+
+Scanning folder...
+
+Moved image.jpg -> Images
+Moved resume.pdf -> Documents
+Moved notes.txt -> Documents
+Moved song.mp3 -> Audio
+Moved movie.mp4 -> Videos
+Moved project.zip -> Others
+
+------------------------------------------
+Total Files Processed : 6
+Successfully Organized : 6
+Errors                : 0
+------------------------------------------
+
+Organization Completed Successfully!
+
+A log file (file_log.txt) has been generated.
